@@ -405,7 +405,7 @@ button,
 /* MOBILE */
 @media (max-width: 767.98px) {
     .header-beranda {
-        padding: 24px 16px 28px;
+        padding: 40px 16px 50px !important;
         border-radius: 0 0 15px 15px;
     }
 
